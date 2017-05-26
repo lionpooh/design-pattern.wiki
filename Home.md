@@ -1,2 +1,2 @@
-Welcome to the design-pattern wiki!
-디자인 패턴 공부~
+Welcome to the design-pattern wiki!</br>
+디자인 패턴 공부
